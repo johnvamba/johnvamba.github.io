@@ -218,6 +218,7 @@ export const projects: Project[] = [
     bestFor: "QA automation, .NET",
     category: "QA & .NET",
     url: "https://crosstx.com",
+    image: "/images/legend.png",
   },
   {
     name: "Amrap Music Catalog",
@@ -226,6 +227,7 @@ export const projects: Project[] = [
     bestFor: "Backend and API design, leading a build",
     category: "Full stack",
     url: "https://amrap.org.au",
+    image: "/images/amrap.png",
   },
   {
     name: "Neuma Care",
@@ -240,6 +242,7 @@ export const projects: Project[] = [
     result: "Web POS with product management, multi-location stock, transfers and sales reports.",
     bestFor: "Business systems, retail",
     category: "Full stack",
+    image: "/images/moneycache.png",
   },
   {
     name: "Easyamends",
@@ -247,6 +250,7 @@ export const projects: Project[] = [
     result: "Design proofing and annotation with fine-grained, multi-role permissions.",
     bestFor: "Multi-tenant roles, SaaS",
     category: "Full stack",
+    image: "/images/easyamends.png",
   },
   {
     name: "LockedInLust Lounge",
@@ -263,6 +267,7 @@ export const projects: Project[] = [
     bestFor: "Shopify, migrations",
     category: "CMS & e-commerce",
     url: "https://proteinmalta.com",
+    image: "/images/proteinmalta.png",
   },
   {
     name: "Coggno and Sprolo SEO",
@@ -278,6 +283,7 @@ export const projects: Project[] = [
     bestFor: "Math-heavy frontend, visualisation",
     category: "Frontend",
     url: "https://johnvamba.github.io/ind_struct_analysis",
+    image: "/images/sac.png",
   },
   {
     name: "MSU–IIT 3D Campus Map",
