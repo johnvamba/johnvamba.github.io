@@ -5,13 +5,13 @@
 
 export const profile = {
   name: "John Vincent A. Amba",
-  shortName: "John V Amba",
+  shortName: "John Amba",
   headline: "Senior Full Stack Web Developer",
   stackLine: "Laravel · ASP.NET Core · React · Vue",
   summary:
     "I build and maintain scalable web apps end to end, from architecture and custom CMS work to performance and SEO. I am comfortable leading projects, mentoring developers and working directly with clients.",
   intro:
-    "Senior Full Stack Web Developer with 8+ years across Laravel, ASP.NET Core, React and Vue. Currently an engineer on the Legend care coordination platform.",
+    "Full Stack Web Developer with 8+ years across Laravel, ASP.NET Core, Nodejs, React and Vue. Test Builder with PHPUnit and Playwright",
   location: "Philippines (PHT, UTC+8)",
   experienceYears: "8+",
   currentRole: "Engineer at Wellgineering",
@@ -89,10 +89,12 @@ export const skills: SkillGroup[] = [
 ];
 
 export const extraSkills: string[] = [
+  "Automation tests",
   "Figma to pixel-perfect code",
   "GA4, Meta and TikTok pixels",
-  "React Native",
+  "Flutter/React Native",
   "FHIR and HL7 (learning)",
+  "AI / ML"
 ];
 
 export type Role = {
