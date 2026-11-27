@@ -259,6 +259,7 @@ export const projects: Project[] = [
     bestFor: "Real-time features, performance",
     category: "Full stack",
     url: "https://lounge.lockedinlust.com",
+    image: "/images/lil.png"
   },
   {
     name: "Protein Malta",
@@ -270,11 +271,12 @@ export const projects: Project[] = [
     image: "/images/proteinmalta.png",
   },
   {
-    name: "Coggno and Sprolo SEO",
-    stack: "WordPress · Duda · Shopify",
-    result: "Ahrefs score 67 → 90+ at Coggno; 40% lighter pages after the Sprolo Duda migration.",
+    name: "Coggno",
+    stack: "WordPress · SEO",
+    result: "Ahrefs score 67 → 90+ at Coggno; Built custom plugin for sitemap links from external source",
     bestFor: "Marketing sites, SEO, Core Web Vitals",
     category: "CMS & e-commerce",
+    image: "/images/coggno.png"
   },
   {
     name: "Structural Analysis Calculator",
