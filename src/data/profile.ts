@@ -244,6 +244,7 @@ export const projects: Project[] = [
     result: "Web POS with product management, multi-location stock, transfers and sales reports.",
     bestFor: "Business systems, retail",
     category: "Full stack",
+    url: "https://money-cache.com/login",
     image: "/images/moneycache.png",
   },
   {
@@ -278,6 +279,7 @@ export const projects: Project[] = [
     result: "Ahrefs score 67 → 90+ at Coggno; Built custom plugin for sitemap links from external source",
     bestFor: "Marketing sites, SEO, Core Web Vitals",
     category: "CMS & e-commerce",
+    url: "https://coggno.com",
     image: "/images/coggno.png"
   },
   {
